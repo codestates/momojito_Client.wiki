@@ -2,8 +2,6 @@ Home
 
 Team rule
 
-Wireframe
-
-Prototype
+[Prototype & Wireframe](https://github.com/codestates/momojito_Client/wiki/Prototype-&-Wire-Frame)
 
 DB scheme
