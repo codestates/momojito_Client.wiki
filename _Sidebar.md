@@ -1,4 +1,4 @@
-Home
+[Home](https://github.com/codestates/momojito_Client/wiki)
 
 Team rule
 
