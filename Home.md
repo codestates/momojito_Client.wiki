@@ -1,4 +1,8 @@
 ## Team Maldivian
+조영권(팀장): Front-end
+이정로: Front-end
+백도현: Front-end
+강민구: Back-end
 
 ## Project Name
 Momojito (모모히또)
