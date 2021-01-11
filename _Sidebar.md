@@ -4,4 +4,4 @@ Team rule
 
 [Prototype & Wireframe](https://github.com/codestates/momojito_Client/wiki/Prototype-&-Wire-Frame)
 
-DB scheme
+[DB Scheme](https://github.com/codestates/momojito_Client/wiki/DB-Scheme)
