@@ -1,6 +1,6 @@
-* [Home](https://github.com/codestates/momojito_Client/wiki)
+* [홈](https://github.com/codestates/momojito_Client/wiki)
 
-* Team
+* 팀
 
   * [Team Rule](https://github.com/codestates/momojito_Client/wiki/Team-Rule)
 
