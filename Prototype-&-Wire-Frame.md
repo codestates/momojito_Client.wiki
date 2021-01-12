@@ -1,5 +1,10 @@
 ### Prototype (mobile) 
 ![Prototype](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F3472870f-5142-4f98-be0e-ac7438bce039%2FUntitled.png?table=block&id=e915a449-4a7c-48a9-9190-b28dc4530ec8&width=2460&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
 
+### Prototype (desktop)
+
+![Prototype2](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F97a704d2-44f0-4e4e-98b7-780023877e80%2FUntitled.png?table=block&id=5122f0e1-a945-4140-96f1-fa5121e374d4&width=4190&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
+
+
 ### Wire Frame
 ![Wireframe](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F1b3a23bf-9943-4415-a2d6-15100b8f6de3%2FUntitled.png?table=block&id=feca0dc7-7958-4c3a-a188-0a94718408de&width=2250&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
