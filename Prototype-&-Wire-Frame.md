@@ -3,6 +3,8 @@
 
 ### Prototype (desktop)
 
+![Prototype2](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F6ccbee95-8d2b-4d50-8ecc-ba25984e3fe3%2FUntitled.png?table=block&id=98056425-a6d5-4e62-96f7-ae6879bf6faf&width=4190&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
+
 ![Prototype2](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F97a704d2-44f0-4e4e-98b7-780023877e80%2FUntitled.png?table=block&id=5122f0e1-a945-4140-96f1-fa5121e374d4&width=4190&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
 
 
