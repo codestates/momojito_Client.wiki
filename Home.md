@@ -9,6 +9,7 @@
 - **프로젝트 형태 :** 수강생 프로젝트
 - **팀원 :** 조영권(팀장), 강민구, 이정로, 백도현
 - **배포 링크 :** [https://momojito.net/](https://momojito.net/)
+- **서비스 소개영상 :** [유튜브 Link](https://youtu.be/0S49UQj-SDo)
 
 # 2. Project
 
@@ -39,6 +40,5 @@
 ### 데스크톱 UI
 
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/9d9d2947-77f4-4991-94f7-d651b0b472ee/Untitled.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210206%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210206T070649Z&X-Amz-Expires=86400&X-Amz-Signature=8e072e0f896916748391c1388349265963e0d8db67bd6d4830c76876b5f7ba4c&X-Amz-SignedHeaders=host)
-
 
 
