@@ -10,6 +10,7 @@
 - **팀원 :** 조영권(팀장), 강민구, 이정로, 백도현
 - **배포 링크 :** [https://momojito.net/](https://momojito.net/)
 - **서비스 소개영상 :** [유튜브 Link](https://youtu.be/0S49UQj-SDo)
+- **개발 과정 :** [Dev log](https://www.notion.so/Team-Maldivian-2a707e5b3ffd49a28baabdd4366ca720)
 
 # 2. Project
 
